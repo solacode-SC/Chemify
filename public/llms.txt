@@ -1,0 +1,18 @@
+# Chemify — Modern Chemistry Visualized
+
+> Chemify (https://chemify.solaymanbuilds.com) is a free, multilingual (English, French, Arabic) interactive chemistry web application combining a 118-element IUPAC periodic table, a real-time chemical reaction simulation lab (macroscopic glassware + atomic collisions), and 10 precision chemistry calculators with step-by-step crash courses.
+
+## Core Modules (English)
+- [Home & Overview](https://chemify.solaymanbuilds.com/): Interactive botanical chemistry observatory overview, key features, and FAQ.
+- [Interactive Periodic Table (118 Elements)](https://chemify.solaymanbuilds.com/elements): Filter by chemical family, physical state (Solid, Liquid, Gas), and period; inspect 3D Bohr electron shells, atomic mass, electronegativity, melting/boiling points, and density.
+- [Virtual Chemistry Lab & Reaction Simulator](https://chemify.solaymanbuilds.com/lab): Live laboratory glassware bench and kinetic molecular collision view supporting 19+ balanced chemical reactions, custom formula synthesis, limiting/excess reagent detection, 1-click stoichiometric mass auto-balancing, and Lavoisier mass conservation.
+- [10 Precision Chemistry Calculators & Crash Courses](https://chemify.solaymanbuilds.com/tools): Free instant calculators for Molar Mass, Chemical Equation Balancing (Gaussian matrix solver), Stoichiometry, pH & pOH, Molarity & Dilution, Percent Composition, Gibbs Free Energy, Ideal Gas Law (PV=nRT), Empirical Formula, and Oxidation States.
+- [About Chemify](https://chemify.solaymanbuilds.com/about): Educational mission and open-science chemistry architecture.
+
+## Multilingual Editions
+- [Français (French Edition)](https://chemify.solaymanbuilds.com/fr/): Tableau périodique des 118 éléments, laboratoire virtuel de réactions chimiques et 10 calculateurs gratuits ([Éléments](https://chemify.solaymanbuilds.com/fr/elements), [Laboratoire](https://chemify.solaymanbuilds.com/fr/lab), [Outils](https://chemify.solaymanbuilds.com/fr/tools)).
+- [العربية (Arabic RTL Edition)](https://chemify.solaymanbuilds.com/ar/): الجدول الدوري التفاعلي لـ 118 عنصراً، مختبر الكيمياء الافتراضي و10 حاسبات كيميائية دقيقة ([العناصر](https://chemify.solaymanbuilds.com/ar/elements), [المختبر](https://chemify.solaymanbuilds.com/ar/lab), [الأدوات](https://chemify.solaymanbuilds.com/ar/tools)).
+
+## Extended Knowledge Index
+- [Full Reference Documentation (llms-full.txt)](https://chemify.solaymanbuilds.com/llms-full.txt): Complete list of simulated chemical equations, enthalpies, calculator formulas, and multilingual FAQs.
+- [XML Sitemap](https://chemify.solaymanbuilds.com/sitemap.xml): Full multilingual hreflang sitemap.

@@ -1,4 +1,74 @@
+# ==============================================================================
+# Chemify — Search Engine & AI Answer Engine Crawler Directives
+# Domain: https://chemify.solaymanbuilds.com
+# ==============================================================================
+
+# General Web Crawlers
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /private/
 
+# Primary Search Engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+# AI Answer Engines & Retrieval-Augmented Generation (AEO / GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+# Sitemaps & AI Knowledge Index
 Sitemap: https://chemify.solaymanbuilds.com/sitemap.xml
+# LLMs.txt: https://chemify.solaymanbuilds.com/llms.txt
+# LLMs-Full.txt: https://chemify.solaymanbuilds.com/llms-full.txt

@@ -15,14 +15,31 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 
 const STORAGE_KEY = 'chemify_lang';
 
+function detectLangFromUrl(): Language | null {
+  if (typeof window === 'undefined') return null;
+  const path = window.location.pathname.toLowerCase();
+  if (path === '/fr' || path.startsWith('/fr/')) return 'fr';
+  if (path === '/ar' || path.startsWith('/ar/')) return 'ar';
+  if (path === '/en' || path.startsWith('/en/')) return 'en';
+
+  const params = new URLSearchParams(window.location.search);
+  const qLang = params.get('lang');
+  if (qLang === 'en' || qLang === 'fr' || qLang === 'ar') return qLang;
+
+  return null;
+}
+
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [language, setLanguageState] = useState<Language>(() => {
+    // 1. Prioritize URL language prefix (/fr/..., /ar/...) for SEO & direct links
+    const urlLang = detectLangFromUrl();
+    if (urlLang) return urlLang;
+
     try {
       const saved = localStorage.getItem(STORAGE_KEY) as Language | null;
       if (saved === 'en' || saved === 'fr' || saved === 'ar') {
         return saved;
       }
-      // Browser language check: if user's system starts with 'ar', default to Arabic, if 'fr', French, else English
       if (typeof navigator !== 'undefined') {
         if (navigator.language?.startsWith('ar')) return 'ar';
         if (navigator.language?.startsWith('fr')) return 'fr';
@@ -85,4 +102,3 @@ export const useLanguage = (): LanguageContextType => {
   }
   return context;
 };
-

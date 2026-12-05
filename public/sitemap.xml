@@ -1,8 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ================= HOME (EN / FR / AR) ================= -->
   <url>
     <loc>https://chemify.solaymanbuilds.com/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/" />
   </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/fr/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/" />
+  </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/ar/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/" />
+  </url>
+
+  <!-- ================= PERIODIC TABLE EXPLORER (EN / FR / AR) ================= -->
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/elements</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/elements" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/elements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/elements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/elements" />
+  </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/fr/elements</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/elements" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/elements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/elements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/elements" />
+  </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/ar/elements</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/elements" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/elements" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/elements" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/elements" />
+  </url>
+
+  <!-- ================= REACTION SIMULATION LAB (EN / FR / AR) ================= -->
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/lab</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/lab" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/lab" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/lab" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/lab" />
+  </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/fr/lab</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/lab" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/lab" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/lab" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/lab" />
+  </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/ar/lab</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/lab" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/lab" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/lab" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/lab" />
+  </url>
+
+  <!-- ================= 10 CHEMISTRY TOOLS & CALCULATORS (EN / FR / AR) ================= -->
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/tools</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/tools" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/tools" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/tools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/tools" />
+  </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/fr/tools</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/tools" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/tools" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/tools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/tools" />
+  </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/ar/tools</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/tools" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/tools" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/tools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/tools" />
+  </url>
+
+  <!-- ================= ABOUT (EN / FR / AR) ================= -->
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/about</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/about" />
+  </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/fr/about</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/about" />
+  </url>
+  <url>
+    <loc>https://chemify.solaymanbuilds.com/ar/about</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chemify.solaymanbuilds.com/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chemify.solaymanbuilds.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://chemify.solaymanbuilds.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chemify.solaymanbuilds.com/about" />
+  </url>
+
 </urlset>

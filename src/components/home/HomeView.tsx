@@ -4,6 +4,7 @@ import { AboutSection } from './AboutSection';
 import { FeaturesSection } from './FeaturesSection';
 import { PeriodicTableTeaser } from './PeriodicTableTeaser';
 import { PersonasSection } from './PersonasSection';
+import { FaqSection } from './FaqSection';
 import { CtaBanner } from './CtaBanner';
 import { AppView } from '../common/Navbar';
 
@@ -49,6 +50,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
       <FeaturesSection onNavigate={onNavigate} />
       <PeriodicTableTeaser onNavigate={onNavigate} />
       <PersonasSection onNavigate={onNavigate} />
+      <FaqSection />
       <CtaBanner onNavigate={onNavigate} />
     </div>
   );

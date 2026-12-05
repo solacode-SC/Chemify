@@ -1,0 +1,27 @@
+{
+  "name": "Chemify — Modern Chemistry Visualized",
+  "short_name": "Chemify",
+  "description": "Interactive 118-element periodic table, live chemical reaction simulator, and 10 precision chemistry calculators in English, French, and Arabic.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#E6E2D3",
+  "theme_color": "#4E5B47",
+  "orientation": "any",
+  "lang": "en",
+  "categories": ["education", "science", "utilities"],
+  "icons": [
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

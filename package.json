@@ -6,7 +6,7 @@
   "main": "script.js",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "tsc && vite build && node scripts/generate-seo-pages.mjs",
     "preview": "vite preview"
   },
   "repository": {
